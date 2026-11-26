@@ -13,6 +13,16 @@ Consider a simple question: *When did I last replace this part, and which one fi
 - **Give people and agents a common record.** A person should be able to read and edit the information an assistant uses. When an agent acts on someone's behalf, its permissions, the change it made and the evidence behind it should be visible to that person.
 - **Care for the system over time.** Know when a source last updated, notice when it goes quiet, and practice recovering what matters. An answer based on an old copy should carry its date.
 
+## Naming personal software
+
+Personal software can feel like yours and still be easy for someone else to discover and use. Each name serves the place where people see it.
+
+- **Repository names describe the job.** Use clear, descriptive names. The GitHub account already identifies the owner.
+- **CLI commands are short and recognizable.** Choose a name that's easy to type and check for conflicts on the systems where it will be used.
+- **App names can be personal.** Use a name that feels at home in the launcher and still tells people what the app does.
+
+For example, the clipboard manager uses `DovieW/clipboard-manager` as its repository name, `clipboard` as its command, and **Dovie's Clipboard** as its display name. The browser extension follows the same pattern with `DovieW/browser-mods` and **Dovie's Browser Mods**.
+
 ## Where to begin
 
 Pick one question you have had to answer twice. Find the sources you used, connect just enough of them to answer it, and give yourself an easy way to record the next change. Try the same question again a month later. What was hard to find, stale or wrong will tell you where to work next.
