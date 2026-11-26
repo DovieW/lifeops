@@ -21,7 +21,7 @@ Personal software can feel like yours and still be easy for someone else to disc
 - **CLI commands are short and recognizable.** Choose a name that's easy to type and check for conflicts on the systems where it will be used.
 - **App names can be personal.** Use a name that feels at home in the launcher and still tells people what the app does.
 
-For example, the clipboard manager uses `DovieW/clipboard-manager` as its repository name, `clipboard` as its command, and **Dovie's Clipboard** as its display name. The browser extension follows the same pattern with `DovieW/browser-mods` and **Dovie's Browser Mods**.
+The naming choices for the clipboard manager are `DovieW/clipboard-manager` for the repository, `clipboard` for the command, and **Dovie's Clipboard** for the app. The same pattern gives the browser extension `DovieW/browser-mods` for the repository and **Dovie's Browser Mods** for the app.
 
 ## Where to begin
 
