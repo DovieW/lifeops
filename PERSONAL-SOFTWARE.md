@@ -27,6 +27,19 @@ identity. A mod groups a recognizable job. An action says what will happen.
 synonym and shortcut. Put frequent actions close at hand. Let someone reach
 a single action directly without navigating the whole system.
 
+**Put controls where the work happens.** Give a job the same mod name on
+every platform. Each version of the mod owns its actions, rules, permissions
+and recovery controls on that platform. For example, Remote Send on a phone
+chooses participating computers, Remote Send on a computer controls paste
+behavior, and Remote Send in a browser sets site rules. A person looking for
+any of these choices should be able to start with Remote Send.
+
+Reserve application Settings and Maintenance for the application itself,
+including appearance, updates, backups and shared infrastructure. If a
+setting changes only one mod, put it in that mod. Search and shortcuts can
+link directly to the owning mod. Keep existing links and saved choices
+working when controls move.
+
 **Consolidate shared behavior.** Choose the AI provider once. Let the image
 editor and clipboard use the same image. Give every feature the same way to
 explain a missing permission. A new action rarely needs its own settings system.
