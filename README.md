@@ -13,6 +13,12 @@ Consider a simple question: *When did I last replace this part, and which one fi
 - **Give people and agents a common record.** A person should be able to read and edit the information an assistant uses. When an agent acts on someone's behalf, its permissions, the change it made and the evidence behind it should be visible to that person.
 - **Care for the system over time.** Know when a source last updated, notice when it goes quiet, and practice recovering what matters. An answer based on an old copy should carry its date.
 
+## Personal software
+
+The [Personal Software Manifesto](PERSONAL-SOFTWARE.md) describes how to build
+tools around one person's routines, share capabilities across applications,
+choose dependencies and agent skills, and keep the result fast and recoverable.
+
 ## Naming personal software
 
 Personal software can feel like yours and still be easy for someone else to discover and use. Each name serves the place where people see it.
@@ -21,7 +27,7 @@ Personal software can feel like yours and still be easy for someone else to disc
 - **CLI commands are short and recognizable.** Choose a name that's easy to type and check for conflicts on the systems where it will be used.
 - **App names can be personal.** Use a name that feels at home in the launcher and still tells people what the app does.
 
-The naming choices for the clipboard manager are `DovieW/clipboard-manager` for the repository, `clipboard` for the command, and **Dovie's Clipboard** for the app. The same pattern gives the browser extension `DovieW/browser-mods` for the repository and **Dovie's Browser Mods** for the app.
+The naming choices for the clipboard manager are `DovieW/clipboard-manager` for the repository, `clipboard` for the command, and **Dovie's Clipboard** for the app. For a family of related products, a shared repository name can describe the family. **Dovie's Browser Mods** and **Dovie's Desktop Mods** can each have a distinct place in the launcher.
 
 ## Where to begin
 
