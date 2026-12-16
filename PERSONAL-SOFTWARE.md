@@ -80,6 +80,15 @@ expensive work when requested.
 **Make feedback fast.** Editing a label should not rebuild the world. Test the
 affected behavior quickly enough to keep a person or an agent in the task.
 
+**Keep routine updates small.** Measure what the person actually downloads
+for a first install and for a typical update. Fixing a clipboard shortcut
+shouldn't mean downloading the keyboard and its dictionary again.
+
+Keep small features together. When a large component rarely changes, weigh
+the repeated downloads against the cost of updating it separately. If you
+split it out, let the app handle compatibility and recovery. Show what will
+change and how much it will download in one place.
+
 **Verify at the right depth.** Run focused checks as you work. Before a release,
 exercise installation, interaction, upgrades and recovery. Run longer regression
 and performance checks regularly. Bring discoveries back to the next change.
