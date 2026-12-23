@@ -80,6 +80,15 @@ expensive work when requested.
 **Make feedback fast.** Editing a label should not rebuild the world. Test the
 affected behavior quickly enough to keep a person or an agent in the task.
 
+**Keep personal development local.** Run the tests the change needs on a
+fast local machine. Commit and push the tested change, then install it
+directly on your devices and verify it works. Using your own software on
+several devices still counts as personal use.
+
+Skip GitHub Actions and formal releases by default. Consider them only
+when other people actually contribute to the software or use it and need
+shared checks or a reliable way to get updates.
+
 **Keep routine updates small.** Measure what the person actually downloads
 for a first install and for a typical update. Fixing a clipboard shortcut
 shouldn't mean downloading the keyboard and its dictionary again.
