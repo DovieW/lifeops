@@ -85,9 +85,22 @@ fast local machine. Commit and push the tested change, then install it
 directly on your devices and verify it works. Using your own software on
 several devices still counts as personal use.
 
-Skip GitHub Actions and formal releases by default. Consider them only
-when other people actually contribute to the software or use it and need
-shared checks or a reliable way to get updates.
+Skip GitHub Actions by default. Add shared checks when other contributors
+need them.
+
+**Coordinate changes across applications.** When two apps need to change
+together, test the interface they share and update them together when
+practical. A phone may be offline when the desktop updates. Keep the
+previous interface working when possible. If an update breaks compatibility,
+check versions before switching and explain which app needs an update.
+
+Record the Git commit running on each device and keep the previous working
+build available locally for rollback. To reproduce a known working combination
+of apps, start with a short list of their commit hashes.
+
+**Use formal releases sparingly.** Consider a release when other people
+depend on updates, a distribution platform requires one, or a milestone
+needs more than a list of commits to reproduce.
 
 **Keep routine updates small.** Measure what the person actually downloads
 for a first install and for a typical update. Fixing a clipboard shortcut
